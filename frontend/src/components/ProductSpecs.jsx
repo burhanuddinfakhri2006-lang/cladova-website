@@ -1,0 +1,127 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { Ruler, Layers, Package, Zap } from 'lucide-react';
+
+const ProductSpecs = ({ scrollY }) => {
+  const [isVisible, setIsVisible] = useState(false);
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+        }
+      },
+      { threshold: 0.2 }
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+
+    return () => {
+      if (sectionRef.current) {
+        observer.unobserve(sectionRef.current);
+      }
+    };
+  }, []);
+
+  const specs = [
+    {
+      icon: Ruler,
+      title: 'Precision Engineering',
+      value: '120mm - 4000mm',
+      description: 'Masterfully crafted geological textures, perfected with millimeter precision',
+    },
+    {
+      icon: Layers,
+      title: 'Material Composition',
+      value: 'Modified Clay',
+      description: 'Authentic modified clay from nature without resin, no toxic ingredients',
+    },
+    {
+      icon: Package,
+      title: 'Thickness Options',
+      value: '6mm - 20mm',
+      description: 'Each oversized travertine embodies the relentless pursuit of perfection',
+    },
+    {
+      icon: Zap,
+      title: 'Weather Resistant',
+      value: '20+ Years',
+      description: 'Inorganic material without resin, SP+ yet weather resistance, feels like nature',
+    },
+  ];
+
+  return (
+    <section id="specs" ref={sectionRef} className="relative py-32 bg-black text-white overflow-hidden">
+      {/* Background Pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <div className="absolute inset-0" style={{
+          backgroundImage: 'repeating-linear-gradient(0deg, transparent, transparent 2px, white 2px, white 4px)',
+        }}></div>
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-6">
+        {/* Section Header */}
+        <div
+          className={`text-center mb-20 transform transition-all duration-1000 ${
+            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
+          }`}
+        >
+          <div className="inline-block px-4 py-2 bg-white text-black text-xs font-semibold tracking-wider mb-4">
+            TECHNICAL SPECIFICATIONS
+          </div>
+          <h2 className="text-5xl md:text-6xl font-bold mb-6">Engineered to Perfection</h2>
+          <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+            Every detail matters. From geological authenticity to millimeter-precise craftsmanship.
+          </p>
+        </div>
+
+        {/* Specs Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {specs.map((spec, index) => (
+            <div
+              key={index}
+              className={`group relative p-8 bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all duration-500 transform ${
+                isVisible
+                  ? 'translate-y-0 opacity-100'
+                  : 'translate-y-10 opacity-0'
+              }`}
+              style={{ transitionDelay: `${index * 150}ms` }}
+            >
+              {/* Icon */}
+              <div className="mb-6 relative">
+                <div className="w-16 h-16 flex items-center justify-center bg-white text-black group-hover:scale-110 transition-transform duration-300">
+                  <spec.icon size={32} />
+                </div>
+                <div className="absolute top-0 left-0 w-16 h-16 border-2 border-white/20 transform translate-x-2 translate-y-2 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform duration-300"></div>
+              </div>
+
+              {/* Content */}
+              <h3 className="text-xl font-bold mb-2">{spec.title}</h3>
+              <div className="text-3xl font-bold mb-4 text-gray-300">{spec.value}</div>
+              <p className="text-sm text-gray-400 leading-relaxed">{spec.description}</p>
+
+              {/* Hover Effect Line */}
+              <div className="absolute bottom-0 left-0 w-0 h-1 bg-white group-hover:w-full transition-all duration-500"></div>
+            </div>
+          ))}
+        </div>
+
+        {/* Additional Info */}
+        <div
+          className={`mt-20 text-center transform transition-all duration-1000 delay-500 ${
+            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
+          }`}
+        >
+          <p className="text-lg text-gray-400 italic">
+            "Each oversized travertine embodies the relentless pursuit of perfection"
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default ProductSpecs;
