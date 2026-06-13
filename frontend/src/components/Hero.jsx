@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Hero = ({ scrollY }) => {
   const heroRef = useRef(null);
@@ -66,10 +67,10 @@ const Hero = ({ scrollY }) => {
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
           }`}
         >
-          <button className="group px-10 py-5 bg-black text-white text-lg font-medium hover:bg-gray-900 transition-all duration-300 transform hover:scale-105 shadow-xl">
+          <Link to="/products" className="group px-10 py-5 bg-black text-white text-lg font-medium hover:bg-gray-900 transition-all duration-300 transform hover:scale-105 shadow-xl text-center">
             Explore Products
             <span className="inline-block ml-2 transform group-hover:translate-x-2 transition-transform">→</span>
-          </button>
+          </Link>
           <button className="px-10 py-5 border-2 border-black text-black text-lg font-medium hover:bg-black hover:text-white transition-all duration-300 shadow-xl">
             Download Specs
           </button>
