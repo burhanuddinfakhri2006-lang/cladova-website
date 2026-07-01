@@ -16,14 +16,17 @@ const Header = () => {
   }, []);
 
   const isProductsPage = location.pathname === '/products';
+  const isTexturesPage = location.pathname === '/textures';
 
-  const navItems = isProductsPage 
+  const navItems = (isProductsPage || isTexturesPage)
     ? [
         { name: 'Home', path: '/' },
         { name: 'Products', path: '/products' },
+        { name: 'Textures', path: '/textures' },
       ]
     : [
         { name: 'Products', path: '/products' },
+        { name: 'Textures', path: '/textures' },
         { name: 'Specs', path: '#specs' },
         { name: 'Benefits', path: '#benefits' },
         { name: 'Design', path: '#design' },

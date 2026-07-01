@@ -1,0 +1,58 @@
+export const textures = [
+  {
+    id: 1,
+    name: 'Classic Beige',
+    category: 'classic',
+    description: 'Warm beige tones with natural porous texture',
+    image: 'https://images.unsplash.com/photo-1781240288409-aa6592170bc7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHx0cmF2ZXJ0aW5lJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODI5MzI3MTl8MA&ixlib=rb-4.1.0&q=85',
+  },
+  {
+    id: 2,
+    name: 'Natural Stone',
+    category: 'rustic',
+    description: 'Authentic geological patterns with organic veining',
+    image: 'https://images.unsplash.com/photo-1777566310373-2c285604f6aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHw0fHx0cmF2ZXJ0aW5lJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODI5MzI3MTl8MA&ixlib=rb-4.1.0&q=85',
+  },
+  {
+    id: 3,
+    name: 'Layered Beauty',
+    category: 'modern',
+    description: 'Horizontal layering with subtle color variations',
+    image: 'https://images.unsplash.com/photo-1669577130208-a0a7cce8584f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHx0cmF2ZXJ0aW5lJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODI5MzI3MTl8MA&ixlib=rb-4.1.0&q=85',
+  },
+  {
+    id: 4,
+    name: 'Ivory Elegance',
+    category: 'polished',
+    description: 'Light cream tones with refined surface',
+    image: 'https://images.pexels.com/photos/20536223/pexels-photo-20536223.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
+  },
+  {
+    id: 5,
+    name: 'Terra Brown',
+    category: 'rustic',
+    description: 'Rich earthy browns with natural character',
+    image: 'https://images.pexels.com/photos/36346040/pexels-photo-36346040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
+  },
+  {
+    id: 6,
+    name: 'Marble Fusion',
+    category: 'polished',
+    description: 'Marble-like veining with polished finish',
+    image: 'https://images.pexels.com/photos/10488865/pexels-photo-10488865.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
+  },
+  {
+    id: 7,
+    name: 'Golden Veins',
+    category: 'classic',
+    description: 'Warm golden tones with dramatic veining',
+    image: 'https://images.pexels.com/photos/12956025/pexels-photo-12956025.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
+  },
+  {
+    id: 8,
+    name: 'Limestone Gray',
+    category: 'modern',
+    description: 'Contemporary gray tones with subtle texture',
+    image: 'https://images.unsplash.com/photo-1700887937875-988a05e36f4a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHw0fHxsaW1lc3RvbmUlMjB0ZXh0dXJlfGVufDB8fHx8MTc4MjkzMjczNnww&ixlib=rb-4.1.0&q=85',
+  },
+];
