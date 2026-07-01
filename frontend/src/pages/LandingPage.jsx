@@ -8,6 +8,7 @@ import Certifications from '../components/Certifications';
 import InfiniteScroll from '../components/InfiniteScroll';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
+import VideoSection from '../components/VideoSection';
 
 const LandingPage = () => {
   const [scrollY, setScrollY] = useState(0);
@@ -31,6 +32,7 @@ const LandingPage = () => {
       <Applications scrollY={scrollY} />
       <Certifications scrollY={scrollY} />
       <InfiniteScroll />
+      <VideoSection />
       <Footer />
     </div>
   );

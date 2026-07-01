@@ -41,25 +41,9 @@ const TexturesPage = () => {
               TEXTURE GALLERY
             </div>
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6">Explore Our Textures</h1>
-            <p className="text-xl text-gray-400 max-w-3xl mx-auto mb-8">
+            <p className="text-xl text-gray-400 max-w-3xl mx-auto">
               Discover the natural beauty of our modified clay travertine surfaces. Each texture tells a unique geological story.
             </p>
-            
-            {/* Video Section */}
-            <div className="max-w-4xl mx-auto mt-12">
-              <div className="relative aspect-video bg-gray-900 shadow-2xl">
-                <iframe
-                  width="100%"
-                  height="100%"
-                  src="https://www.youtube.com/embed/f796JpRQBL0"
-                  title="CLADOVA Product Video"
-                  frameBorder="0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                  className="absolute inset-0"
-                ></iframe>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -98,7 +82,6 @@ const TexturesPage = () => {
                 style={{ transitionDelay: `${index * 50}ms` }}
                 onClick={() => setSelectedTexture(texture)}
               >
-                {/* Image */}
                 <div className="aspect-square relative overflow-hidden">
                   <img
                     src={texture.image}
@@ -109,8 +92,6 @@ const TexturesPage = () => {
                     <ZoomIn className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" size={32} />
                   </div>
                 </div>
-
-                {/* Info */}
                 <div className="p-4">
                   <h3 className="font-bold text-black mb-1">{texture.name}</h3>
                   <p className="text-xs text-gray-600">{texture.description}</p>
@@ -129,7 +110,6 @@ const TexturesPage = () => {
             <p className="text-xl text-gray-600">See how our travertine transforms spaces</p>
           </div>
 
-          {/* Applications Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <div className="relative overflow-hidden group aspect-[4/3]">
               <img
