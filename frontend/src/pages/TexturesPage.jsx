@@ -113,7 +113,7 @@ const TexturesPage = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <div className="relative overflow-hidden group aspect-[4/3]">
               <img
-                src="https://images.unsplash.com/photo-1781447946694-0866520da37e"
+                src="https://images.unsplash.com/photo-1759911720641-5a27a45d0eee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwyfHx0cmF2ZXJ0aW5lJTIwZmFjYWRlfGVufDB8fHx8MTc4Mjk2NjUyNnww&ixlib=rb-4.1.0&q=85"
                 alt="Modern Building Facade"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
@@ -127,8 +127,8 @@ const TexturesPage = () => {
 
             <div className="relative overflow-hidden group aspect-[4/3]">
               <img
-                src="https://images.unsplash.com/photo-1772050409576-c7fd1d003355"
-                alt="Entrance Design"
+                src="https://images.unsplash.com/photo-1536501483244-925da0b87089?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHx0cmF2ZXJ0aW5lJTIwZmFjYWRlfGVufDB8fHx8MTc4Mjk2NjUyNnww&ixlib=rb-4.1.0&q=85"
+                alt="Travertine Installation"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
@@ -141,7 +141,7 @@ const TexturesPage = () => {
 
             <div className="relative overflow-hidden group aspect-[4/3]">
               <img
-                src="https://images.unsplash.com/photo-1453586857165-eb78d44460ca"
+                src="https://images.unsplash.com/photo-1507028151135-1e3f59845b58?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHxidWlsZGluZyUyMGZhY2FkZXxlbnwwfHx8fDE3ODI5NjY1MjZ8MA&ixlib=rb-4.1.0&q=85"
                 alt="Iconic Architecture"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
@@ -155,7 +155,7 @@ const TexturesPage = () => {
 
             <div className="relative overflow-hidden group aspect-[4/3]">
               <img
-                src="https://images.unsplash.com/photo-1557053819-aa6046add523"
+                src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzgyOTY2NTMyfDA&ixlib=rb-4.1.0&q=85"
                 alt="Modern Buildings"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
@@ -169,7 +169,7 @@ const TexturesPage = () => {
 
             <div className="relative overflow-hidden group aspect-[4/3]">
               <img
-                src="https://images.unsplash.com/photo-1650064174374-c88e63c5b744"
+                src="https://images.pexels.com/photos/9943061/pexels-photo-9943061.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
                 alt="Interior Space"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />

@@ -32,30 +32,33 @@ const ProductSpecs = ({ scrollY }) => {
       title: 'Precision Engineering',
       value: '120mm - 4000mm',
       description: 'Masterfully crafted geological textures, perfected with millimeter precision',
+      image: 'https://images.unsplash.com/photo-1525468568166-6f2cd17c7ec9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHx0cmF2ZXJ0aW5lJTIwc3RvbmV8ZW58MHx8fHwxNzgyOTY2NDY4fDA&ixlib=rb-4.1.0&q=85',
     },
     {
       icon: Layers,
       title: 'Material Composition',
       value: 'Modified Clay',
       description: 'Authentic modified clay from nature without resin, no toxic ingredients',
+      image: 'https://images.unsplash.com/photo-1592823582465-413da9037c62?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHxyYXclMjBjbGF5fGVufDB8fHx8MTc4Mjk2NjQ2OHww&ixlib=rb-4.1.0&q=85',
     },
     {
       icon: Package,
       title: 'Thickness Options',
       value: '6mm - 20mm',
       description: 'Each oversized travertine embodies the relentless pursuit of perfection',
+      image: 'https://images.unsplash.com/photo-1609881822156-c5d6c3f038e5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxjbGF5JTIwbWFudWZhY3R1cmluZ3xlbnwwfHx8fDE3ODI5NjY0Njh8MA&ixlib=rb-4.1.0&q=85',
     },
     {
       icon: Zap,
       title: 'Weather Resistant',
       value: '20+ Years',
       description: 'Inorganic material without resin, SP+ yet weather resistance, feels like nature',
+      image: 'https://images.unsplash.com/photo-1648639035105-6bce23c55b67?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwzfHx0cmF2ZXJ0aW5lJTIwc3RvbmV8ZW58MHx8fHwxNzgyOTY2NDY4fDA&ixlib=rb-4.1.0&q=85',
     },
   ];
 
   return (
     <section id="specs" ref={sectionRef} className="relative py-32 bg-black text-white overflow-hidden">
-      {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
           backgroundImage: 'repeating-linear-gradient(0deg, transparent, transparent 2px, white 2px, white 4px)',
@@ -63,7 +66,6 @@ const ProductSpecs = ({ scrollY }) => {
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-6">
-        {/* Section Header */}
         <div
           className={`text-center mb-20 transform transition-all duration-1000 ${
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
@@ -78,46 +80,40 @@ const ProductSpecs = ({ scrollY }) => {
           </p>
         </div>
 
-        {/* Specs Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {specs.map((spec, index) => (
             <div
               key={index}
-              className={`group relative p-8 bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all duration-500 transform ${
+              className={`group relative overflow-hidden bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all duration-500 transform ${
                 isVisible
                   ? 'translate-y-0 opacity-100'
                   : 'translate-y-10 opacity-0'
               }`}
               style={{ transitionDelay: `${index * 150}ms` }}
             >
-              {/* Icon */}
-              <div className="mb-6 relative">
-                <div className="w-16 h-16 flex items-center justify-center bg-white text-black group-hover:scale-110 transition-transform duration-300">
-                  <spec.icon size={32} />
-                </div>
-                <div className="absolute top-0 left-0 w-16 h-16 border-2 border-white/20 transform translate-x-2 translate-y-2 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform duration-300"></div>
+              <div className="aspect-[4/3] overflow-hidden">
+                <img 
+                  src={spec.image} 
+                  alt={spec.title}
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
               </div>
+              
+              <div className="p-8">
+                <div className="mb-6 relative">
+                  <div className="w-16 h-16 flex items-center justify-center bg-white text-black group-hover:scale-110 transition-transform duration-300">
+                    <spec.icon size={32} />
+                  </div>
+                </div>
 
-              {/* Content */}
-              <h3 className="text-xl font-bold mb-2">{spec.title}</h3>
-              <div className="text-3xl font-bold mb-4 text-gray-300">{spec.value}</div>
-              <p className="text-sm text-gray-400 leading-relaxed">{spec.description}</p>
+                <h3 className="text-xl font-bold mb-2">{spec.title}</h3>
+                <div className="text-3xl font-bold mb-4 text-gray-300">{spec.value}</div>
+                <p className="text-sm text-gray-400 leading-relaxed">{spec.description}</p>
 
-              {/* Hover Effect Line */}
-              <div className="absolute bottom-0 left-0 w-0 h-1 bg-white group-hover:w-full transition-all duration-500"></div>
+                <div className="absolute bottom-0 left-0 w-0 h-1 bg-white group-hover:w-full transition-all duration-500"></div>
+              </div>
             </div>
           ))}
-        </div>
-
-        {/* Additional Info */}
-        <div
-          className={`mt-20 text-center transform transition-all duration-1000 delay-500 ${
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
-          }`}
-        >
-          <p className="text-lg text-gray-400 italic">
-            "Each oversized travertine embodies the relentless pursuit of perfection"
-          </p>
         </div>
       </div>
     </section>

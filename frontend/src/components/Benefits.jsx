@@ -32,30 +32,33 @@ const Benefits = ({ scrollY }) => {
       title: 'Authentic Geological Beauty',
       description: 'Authentic modified clay from nature without resin, no toxic ingredients. Healthy and natural.',
       features: ['No toxic ingredients', 'Natural composition', 'Eco-friendly'],
+      image: 'https://images.unsplash.com/photo-1777566310373-2c285604f6aa',
     },
     {
       icon: Shield,
       title: 'Supreme Durability',
       description: 'Inorganic material without resin, SP+ yet weather resistance. Feels like nature, built to last decades.',
       features: ['Weather resistant', '20+ year lifespan', 'UV stable'],
+      image: 'https://images.unsplash.com/photo-1620914695139-9507be60a425?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHx0cmF2ZXJ0aW5lJTIwc3RvbmV8ZW58MHx8fHwxNzgyOTY2NDY4fDA&ixlib=rb-4.1.0&q=85',
     },
     {
       icon: Sparkles,
       title: 'Millimeter Precision',
       description: 'Masterfully crafted geological textures, perfected with millimeter precision for flawless installation.',
       features: ['±0.1mm tolerance', 'Seamless edges', 'Perfect alignment'],
+      image: 'https://images.unsplash.com/photo-1554755229-ca4470e07232?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxjbGF5JTIwdGV4dHVyZXxlbnwwfHx8fDE3ODI5NjY0NzV8MA&ixlib=rb-4.1.0&q=85',
     },
     {
       icon: Leaf,
       title: 'Sustainable Choice',
-      description: 'Inorganic material without resin for 20 years under various extreme climates, with over 70 million applications in 25+ countries.',
+      description: 'Inorganic material without resin for 20 years under various extreme climates, with over 70 million applications.',
       features: ['95.4% CO2 reduction', '98.63% sustainable', 'Global trust'],
+      image: 'https://images.unsplash.com/photo-1499976311613-703e57dd2e53?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHw0fHxyYXclMjBjbGF5fGVufDB8fHx8MTc4Mjk2NjQ2OHww&ixlib=rb-4.1.0&q=85',
     },
   ];
 
   return (
     <section id="benefits" ref={sectionRef} className="relative py-32 bg-white overflow-hidden">
-      {/* Parallax Background Shapes */}
       <div className="absolute inset-0 pointer-events-none">
         <div
           className="absolute top-20 right-10 w-64 h-64 border-2 border-gray-200 transform rotate-12"
@@ -68,7 +71,6 @@ const Benefits = ({ scrollY }) => {
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-6">
-        {/* Section Header */}
         <div
           className={`text-center mb-20 transform transition-all duration-1000 ${
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
@@ -85,7 +87,6 @@ const Benefits = ({ scrollY }) => {
           </p>
         </div>
 
-        {/* Benefits Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           {benefits.map((benefit, index) => (
             <div
@@ -99,46 +100,40 @@ const Benefits = ({ scrollY }) => {
               }`}
               style={{ transitionDelay: `${index * 200}ms` }}
             >
-              <div className="relative p-10 border-2 border-gray-200 hover:border-black transition-all duration-500 hover:shadow-2xl">
-                {/* Icon */}
-                <div className="mb-6">
-                  <div className="w-20 h-20 flex items-center justify-center bg-black text-white group-hover:scale-110 transition-transform duration-300">
-                    <benefit.icon size={40} />
+              <div className="relative border-2 border-gray-200 hover:border-black transition-all duration-500 hover:shadow-2xl overflow-hidden">
+                <div className="aspect-video overflow-hidden">
+                  <img 
+                    src={benefit.image} 
+                    alt={benefit.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                  />
+                </div>
+                
+                <div className="p-10">
+                  <div className="mb-6">
+                    <div className="w-20 h-20 flex items-center justify-center bg-black text-white group-hover:scale-110 transition-transform duration-300">
+                      <benefit.icon size={40} />
+                    </div>
                   </div>
+
+                  <h3 className="text-2xl font-bold text-black mb-4">{benefit.title}</h3>
+                  <p className="text-gray-600 leading-relaxed mb-6">{benefit.description}</p>
+
+                  <ul className="space-y-3">
+                    {benefit.features.map((feature, idx) => (
+                      <li key={idx} className="flex items-center text-sm text-gray-700">
+                        <div className="w-1.5 h-1.5 bg-black mr-3"></div>
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
 
-                {/* Content */}
-                <h3 className="text-2xl font-bold text-black mb-4">{benefit.title}</h3>
-                <p className="text-gray-600 leading-relaxed mb-6">{benefit.description}</p>
-
-                {/* Features List */}
-                <ul className="space-y-3">
-                  {benefit.features.map((feature, idx) => (
-                    <li key={idx} className="flex items-center text-sm text-gray-700">
-                      <div className="w-1.5 h-1.5 bg-black mr-3"></div>
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
-
-                {/* Decorative Corner */}
                 <div className="absolute top-0 right-0 w-16 h-16 border-t-4 border-r-4 border-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="absolute bottom-0 left-0 w-16 h-16 border-b-4 border-l-4 border-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Call to Action */}
-        <div
-          className={`mt-20 text-center transform transition-all duration-1000 delay-700 ${
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
-          }`}
-        >
-          <button className="group px-10 py-5 bg-black text-white text-lg font-medium hover:bg-gray-900 transition-all duration-300 transform hover:scale-105">
-            Discover Full Range
-            <span className="inline-block ml-2 transform group-hover:translate-x-2 transition-transform">→</span>
-          </button>
         </div>
       </div>
     </section>
