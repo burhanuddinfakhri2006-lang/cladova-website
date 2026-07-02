@@ -38,7 +38,7 @@ const Benefits = ({ scrollY }) => {
       icon: Shield,
       title: 'Supreme Durability',
       description: 'Inorganic material without resin, SP+ yet weather resistance. Feels like nature, built to last decades.',
-      features: ['Weather resistant', '20+ year lifespan', 'UV stable'],
+      features: ['Weather resistant', '50 year guarantee', 'UV stable'],
       image: 'https://images.unsplash.com/photo-1620914695139-9507be60a425?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHx0cmF2ZXJ0aW5lJTIwc3RvbmV8ZW58MHx8fHwxNzgyOTY2NDY4fDA&ixlib=rb-4.1.0&q=85',
     },
     {
@@ -52,7 +52,7 @@ const Benefits = ({ scrollY }) => {
       icon: Leaf,
       title: 'Sustainable Choice',
       description: 'Inorganic material without resin for 20 years under various extreme climates, with over 70 million applications.',
-      features: ['95.4% CO2 reduction', '98.63% sustainable', 'Global trust'],
+      features: ['95.4% CO2 reduction', '98.63% sustainable', '50 years warranty'],
       image: 'https://images.unsplash.com/photo-1499976311613-703e57dd2e53?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHw0fHxyYXclMjBjbGF5fGVufDB8fHx8MTc4Mjk2NjQ2OHww&ixlib=rb-4.1.0&q=85',
     },
   ];

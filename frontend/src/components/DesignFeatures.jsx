@@ -33,13 +33,15 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Shape it your way with endless design possibilities',
       stat: '1000+',
       label: 'Design Options',
+      image: 'https://images.unsplash.com/photo-1759911720641-5a27a45d0eee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwyfHx0cmF2ZXJ0aW5lJTIwZmFjYWRlfGVufDB8fHx8MTc4Mjk2NjUyNnww&ixlib=rb-4.1.0&q=85',
     },
     {
       icon: Maximize,
       title: 'Oversized Formats',
-      description: 'Large format slabs up to 4000mm for seamless aesthetics',
-      stat: '4000mm',
-      label: 'Max Length',
+      description: 'Large format slabs up to 2400mm for seamless aesthetics',
+      stat: '1200x2400mm',
+      label: 'Max Size',
+      image: 'https://images.unsplash.com/photo-1625008668243-e10fa6121030?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxzdG9uZSUyMGNsYWRkaW5nfGVufDB8fHx8MTc4Mjk2NjUyNnww&ixlib=rb-4.1.0&q=85',
     },
     {
       icon: Grid,
@@ -47,13 +49,15 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Millimeter precision ensures flawless pattern matching',
       stat: '±0.1mm',
       label: 'Tolerance',
+      image: 'https://images.unsplash.com/photo-1612863234453-4c8e24755054?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHw0fHx0cmF2ZXJ0aW5lJTIwc3RvbmV8ZW58MHx8fHwxNzgyOTY2NDY4fDA&ixlib=rb-4.1.0&q=85',
     },
     {
       icon: Palette,
       title: 'Natural Textures',
       description: 'Authentic geological patterns that never repeat',
-      stat: '100%',
-      label: 'Unique',
+      stat: '50 Years',
+      label: 'Guarantee',
+      image: 'https://images.unsplash.com/photo-1777566310373-2c285604f6aa',
     },
   ];
 
@@ -123,13 +127,17 @@ const DesignFeatures = ({ scrollY }) => {
                 </div>
               </div>
 
-              {/* Visual Element */}
+              {/* Visual Element with Image */}
               <div className="flex-1 relative">
                 <div className="relative w-full aspect-square max-w-md mx-auto">
                   {/* Decorative Frame */}
                   <div className="absolute inset-0 border-4 border-black transform translate-x-4 translate-y-4"></div>
-                  <div className="absolute inset-0 bg-gradient-to-br from-gray-200 to-gray-300 flex items-center justify-center">
-                    <feature.icon size={120} className="text-black opacity-20" />
+                  <div className="absolute inset-0 overflow-hidden">
+                    <img 
+                      src={feature.image} 
+                      alt={feature.title}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                   {/* Animated Corner */}
                   <div className="absolute -top-6 -right-6 w-24 h-24 bg-black animate-pulse"></div>
