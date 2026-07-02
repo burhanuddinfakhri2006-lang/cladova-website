@@ -16,17 +16,16 @@ const Header = () => {
   }, []);
 
   const isProductsPage = location.pathname === '/products';
-  const isTexturesPage = location.pathname === '/textures';
+  const isContactPage = location.pathname === '/contact';
 
-  const navItems = (isProductsPage || isTexturesPage)
+  const navItems = (isProductsPage || isContactPage)
     ? [
         { name: 'Home', path: '/' },
         { name: 'Products', path: '/products' },
-        { name: 'Textures', path: '/textures' },
+        { name: 'Contact Us', path: '/contact' },
       ]
     : [
         { name: 'Products', path: '/products' },
-        { name: 'Textures', path: '/textures' },
         { name: 'Specs', path: '#specs' },
         { name: 'Benefits', path: '#benefits' },
         { name: 'Design', path: '#design' },
@@ -82,9 +81,9 @@ const Header = () => {
           </nav>
 
           {/* CTA Button */}
-          <button className="hidden md:block px-6 py-2.5 bg-black text-white text-sm font-medium hover:bg-gray-800 transition-all duration-300 transform hover:scale-105">
+          <Link to="/contact" className="hidden md:block px-6 py-2.5 bg-black text-white text-sm font-medium hover:bg-gray-800 transition-all duration-300 transform hover:scale-105">
             Contact Us
-          </button>
+          </Link>
 
           {/* Mobile Menu Button */}
           <button
@@ -121,9 +120,9 @@ const Header = () => {
                 </Link>
               )
             ))}
-            <button className="w-full px-6 py-2.5 bg-black text-white text-sm font-medium hover:bg-gray-800 transition-all">
+            <Link to="/contact" className="w-full px-6 py-2.5 bg-black text-white text-sm font-medium hover:bg-gray-800 transition-all text-center block">
               Contact Us
-            </button>
+            </Link>
           </div>
         )}
       </div>
