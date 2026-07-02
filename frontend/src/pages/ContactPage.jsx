@@ -78,12 +78,17 @@ const ContactPage = () => {
               </div>
               <h3 className="text-xl font-bold text-black mb-2">Email Us</h3>
               <p className="text-gray-600 mb-4">Send us your inquiry anytime</p>
-              <a href="mailto:contact@cladova.com" className="text-black font-semibold hover:underline">
-                contact@cladova.com
-              </a>
+              <div className="space-y-2">
+                <a href="mailto:info@cladova.com" className="block text-black font-semibold hover:underline">
+                  info@cladova.com
+                </a>
+                <a href="mailto:yncgloballtd@gmail.com" className="block text-black font-semibold hover:underline">
+                  yncgloballtd@gmail.com
+                </a>
+              </div>
             </div>
 
-            {/* Phone */}
+            {/* Phone - Regional */}
             <div
               className={`group bg-white p-8 border-2 border-gray-200 hover:border-black transition-all duration-500 transform ${
                 isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
@@ -93,11 +98,27 @@ const ContactPage = () => {
               <div className="w-16 h-16 bg-black text-white flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                 <Phone size={32} />
               </div>
-              <h3 className="text-xl font-bold text-black mb-2">Call Us</h3>
-              <p className="text-gray-600 mb-4">Mon-Fri, 9AM - 6PM</p>
-              <a href="tel:+15551234567" className="text-black font-semibold hover:underline">
-                +1 (555) 123-4567
-              </a>
+              <h3 className="text-xl font-bold text-black mb-4">Call Us</h3>
+              <div className="space-y-3 text-sm">
+                <div>
+                  <p className="text-gray-600 mb-1">East Africa</p>
+                  <a href="tel:+254781148510" className="text-black font-semibold hover:underline">
+                    +254 781 148 510
+                  </a>
+                </div>
+                <div>
+                  <p className="text-gray-600 mb-1">South East Asia</p>
+                  <a href="tel:+66649643782" className="text-black font-semibold hover:underline">
+                    +66 64 964 3782
+                  </a>
+                </div>
+                <div>
+                  <p className="text-gray-600 mb-1">Middle East</p>
+                  <a href="tel:+971501764054" className="text-black font-semibold hover:underline">
+                    +971 50 176 4054
+                  </a>
+                </div>
+              </div>
             </div>
 
             {/* Location */}
@@ -108,11 +129,11 @@ const ContactPage = () => {
               style={{ transitionDelay: '300ms' }}
             >
               <div className="w-16 h-16 bg-black text-white flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <MapPin size={32} />
+                <Globe size={32} />
               </div>
-              <h3 className="text-xl font-bold text-black mb-2">Visit Us</h3>
-              <p className="text-gray-600 mb-4">Global Headquarters</p>
-              <p className="text-black font-semibold">Phomi Holding</p>
+              <h3 className="text-xl font-bold text-black mb-2">Global Reach</h3>
+              <p className="text-gray-600 mb-4">120+ Countries Worldwide</p>
+              <p className="text-black font-semibold">1500+ Projects Completed</p>
             </div>
           </div>
 

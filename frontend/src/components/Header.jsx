@@ -48,9 +48,6 @@ const Header = () => {
             <div className="text-2xl font-bold tracking-wider text-black">
               CLADOVA
             </div>
-            <div className="hidden md:block text-xs text-gray-600 border-l-2 border-gray-300 pl-3">
-              By Phomi
-            </div>
           </Link>
 
           {/* Desktop Navigation */}

@@ -68,7 +68,7 @@ const VideoSection = () => {
               width="100%"
               height="100%"
               src="https://www.youtube.com/embed/f796JpRQBL0"
-              title="CLADOVA by Phomi Holding - Product Showcase"
+              title="CLADOVA Product Showcase"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen

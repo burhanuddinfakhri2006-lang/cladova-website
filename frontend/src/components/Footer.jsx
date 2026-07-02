@@ -17,7 +17,6 @@ const Footer = () => {
           {/* Brand Section */}
           <div className="lg:col-span-2">
             <div className="text-3xl font-bold mb-4">CLADOVA</div>
-            <div className="text-sm text-gray-400 mb-6">By Phomi Holding</div>
             <p className="text-gray-400 leading-relaxed mb-6">
               Masterfully crafted modified clay materials. Shape it your way with limitless possibilities.
             </p>
@@ -94,7 +93,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
           <div className="text-sm text-gray-400">
-            © 2025 CLADOVA by Phomi Holding. All rights reserved.
+            © 2025 CLADOVA. All rights reserved.
           </div>
           <div className="flex space-x-6 text-sm">
             <a href="#" className="text-gray-400 hover:text-white transition-colors">
