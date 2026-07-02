@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Award, CheckCircle, Leaf, TrendingDown } from 'lucide-react';
+import { Award, TrendingDown, Leaf } from 'lucide-react';
 
 const Certifications = ({ scrollY }) => {
   const [isVisible, setIsVisible] = useState(false);
@@ -62,13 +62,6 @@ const Certifications = ({ scrollY }) => {
       description: 'Counting from manufacturing to product recovery (ISO 14067)',
       badge: 'Green Building',
     },
-  ];
-
-  const standards = [
-    { name: 'ISO 14067', description: 'Carbon Footprint Certification' },
-    { name: 'LEED Compliant', description: 'Green Building Standard' },
-    { name: 'EU Standards', description: 'European Safety & Quality' },
-    { name: 'ASTM Tested', description: 'Material Performance Standards' },
   ];
 
   return (
@@ -163,19 +156,66 @@ const Certifications = ({ scrollY }) => {
           }`}
         >
           <h3 className="text-3xl font-bold text-center mb-12">Global Standards & Compliance</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {standards.map((standard, index) => (
-              <div
-                key={index}
-                className="group p-6 bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/30 transition-all duration-300"
-              >
-                <div className="flex items-center mb-3">
-                  <CheckCircle className="mr-2 text-white" size={20} />
-                  <h4 className="font-bold">{standard.name}</h4>
-                </div>
-                <p className="text-sm text-gray-400">{standard.description}</p>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
+            {/* Bureau Veritas */}
+            <div className="group p-6 bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
+              <div className="h-24 flex items-center justify-center mb-4">
+                <img 
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bureau_Veritas_logo.svg/320px-Bureau_Veritas_logo.svg.png"
+                  alt="Bureau Veritas"
+                  className="max-h-full max-w-full object-contain filter brightness-0 invert"
+                />
               </div>
-            ))}
+              <p className="text-xs text-gray-400 text-center">Bureau Veritas Certified</p>
+            </div>
+
+            {/* Green Label Singapore */}
+            <div className="group p-6 bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
+              <div className="h-24 flex items-center justify-center mb-4">
+                <img 
+                  src="https://www.sec.org.sg/images/default-source/green-label/green-label-logo.png"
+                  alt="Green Label Singapore"
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p className="text-xs text-gray-400 text-center">Green Label Singapore</p>
+            </div>
+
+            {/* LEED */}
+            <div className="group p-6 bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
+              <div className="h-24 flex items-center justify-center mb-4">
+                <img 
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/LEED_Certification_Mark.svg/200px-LEED_Certification_Mark.svg.png"
+                  alt="LEED Certified"
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p className="text-xs text-gray-400 text-center">LEED Compliant</p>
+            </div>
+
+            {/* UL Greenguard */}
+            <div className="group p-6 bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
+              <div className="h-24 flex items-center justify-center mb-4">
+                <img 
+                  src="https://www.ul.com/sites/g/files/qbfpbp251/files/2021-03/greenguard-gold-mark.png"
+                  alt="UL Greenguard"
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p className="text-xs text-gray-400 text-center">GREENGUARD Certified</p>
+            </div>
+
+            {/* EU Ecolabel */}
+            <div className="group p-6 bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/30 transition-all duration-300 flex flex-col items-center justify-center">
+              <div className="h-24 flex items-center justify-center mb-4">
+                <img 
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/EU_Ecolabel_logo.svg/200px-EU_Ecolabel_logo.svg.png"
+                  alt="EU Ecolabel"
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p className="text-xs text-gray-400 text-center">EU Ecolabel</p>
+            </div>
           </div>
         </div>
 
