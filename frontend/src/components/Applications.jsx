@@ -53,7 +53,7 @@ const Applications = ({ scrollY }) => {
     },
     {
       icon: Home,
-      title: 'Interior Walls (Limited)',
+      title: 'Interior Walls',
       description: 'Premium interior applications for selected high-traffic areas',
       examples: ['Feature walls', 'Commercial lobbies', 'High-traffic zones'],
     },
