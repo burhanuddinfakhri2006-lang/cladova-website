@@ -46,12 +46,16 @@ const Hero = ({ scrollY }) => {
           <div className="absolute -inset-4 border-4 border-black/10 pointer-events-none"></div>
           
           {/* Main Image Container */}
-          <div className="relative bg-white shadow-2xl">
+          <div className="relative bg-gradient-to-r from-white via-white to-black shadow-2xl overflow-hidden">
             <img
               src="https://customer-assets.emergentagent.com/job_d2ee6682-d1dd-45e8-8d9e-c1a3c87a4512/artifacts/5v6pokow_CLADOVA%20-2026-2027-compressed%20%281%29.pdf.png"
               alt="CLADOVA Travertine Product"
               className="w-full h-auto object-contain"
             />
+            {/* Right side gradient overlay to blend into black background */}
+            <div className="absolute inset-y-0 right-0 w-1/3 bg-gradient-to-l from-black via-black/70 to-transparent pointer-events-none"></div>
+            {/* Bottom gradient for depth */}
+            <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/20 to-transparent pointer-events-none"></div>
           </div>
 
           {/* Floating Corner Labels */}
