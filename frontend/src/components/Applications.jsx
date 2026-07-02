@@ -32,36 +32,42 @@ const Applications = ({ scrollY }) => {
       title: 'Building Facades',
       description: 'Stunning exterior cladding for modern and traditional architecture',
       examples: ['High-rise buildings', 'Commercial facades', 'Residential exteriors'],
+      image: 'https://images.unsplash.com/photo-1614595737476-42487331b8a1?w=800&q=80',
     },
     {
       icon: Wind,
       title: 'Outdoor Cladding',
       description: 'Weather-resistant exterior surfaces suitable for all climates with 50-year guarantee',
       examples: ['Exterior walls', 'Outdoor panels', 'Weatherproof facades'],
+      image: 'https://images.unsplash.com/photo-1615406020658-6c4b805f1f30?w=800&q=80',
     },
     {
       icon: Home,
       title: 'Exterior Features',
       description: 'Durable outdoor architectural elements with superior weather resistance',
       examples: ['Entrance facades', 'Exterior columns', 'Outdoor features'],
+      image: 'https://images.unsplash.com/photo-1619218070141-bcfeb8b93074?w=800&q=80',
     },
     {
       icon: Waves,
       title: 'Landscape & Outdoor',
       description: 'Perfect for outdoor applications including pathways and exterior features',
       examples: ['Outdoor pathways', 'Garden walls', 'Exterior landscapes'],
+      image: 'https://images.unsplash.com/photo-1691425700573-5e2e6e4f6157?w=800&q=80',
     },
     {
       icon: Home,
       title: 'Interior Walls',
       description: 'Premium interior applications for selected high-traffic areas',
       examples: ['Feature walls', 'Commercial lobbies', 'High-traffic zones'],
+      image: 'https://images.unsplash.com/photo-1781447946694-0866520da37e?w=800&q=80',
     },
     {
       icon: Droplet,
       title: 'Specialized Areas',
       description: 'Weather-resistant solutions for challenging outdoor environments',
       examples: ['Coastal areas', 'Extreme climates', 'High-altitude regions'],
+      image: 'https://images.unsplash.com/photo-1767722998970-138159db5555?w=800&q=80',
     },
   ];
 
@@ -100,6 +106,15 @@ const Applications = ({ scrollY }) => {
               }`}
               style={{ transitionDelay: `${index * 100}ms` }}
             >
+              {/* Image */}
+              <div className="aspect-video overflow-hidden">
+                <img 
+                  src={app.image} 
+                  alt={app.title}
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+
               {/* Content */}
               <div className="p-8 relative z-10">
                 <div className="mb-6">
