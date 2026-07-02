@@ -1,0 +1,22 @@
+{
+  "summary": "Verified removal of 'Global Presence' section from Contact page. All expected sections (Email Us, Call Us, Business Hours, Request Physical Samples) are present. No trace of Global Presence text or related sub-phrases (120+ countries, 1500+ completed projects, Exterior facade specialists, 50 years guarantee, Fire-rated & certified) found on the page.",
+  "tested_scope": ["frontend"],
+  "passed": [
+    "Contact page loads successfully at /contact",
+    "'Global Presence' text NOT present anywhere on the page",
+    "Sub-phrase '120+ countries' absent",
+    "Sub-phrase '1500+ completed projects' absent",
+    "Sub-phrase 'Exterior facade specialists' absent",
+    "Sub-phrase '50 years guarantee' absent",
+    "Sub-phrase 'Fire-rated & certified' absent",
+    "Email Us card visible",
+    "Call Us card visible",
+    "Business Hours section visible",
+    "Request Physical Samples section visible"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "N/A", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}

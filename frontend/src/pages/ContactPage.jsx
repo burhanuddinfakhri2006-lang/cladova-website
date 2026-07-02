@@ -244,33 +244,6 @@ const ContactPage = () => {
                 isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'
               }`}
             >
-              {/* Global Presence */}
-              <div className="bg-white p-8 border-2 border-gray-200">
-                <div className="flex items-start space-x-4">
-                  <div className="w-12 h-12 bg-black text-white flex items-center justify-center flex-shrink-0">
-                    <Globe size={24} />
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-bold text-black mb-2">Global Presence</h3>
-                    <p className="text-gray-600 mb-4">Serving clients in 120+ countries worldwide with 1500+ completed projects.</p>
-                    <div className="space-y-2 text-sm">
-                      <div className="flex items-center text-gray-700">
-                        <div className="w-1.5 h-1.5 bg-black rounded-full mr-2"></div>
-                        Exterior facade specialists
-                      </div>
-                      <div className="flex items-center text-gray-700">
-                        <div className="w-1.5 h-1.5 bg-black rounded-full mr-2"></div>
-                        50 years guarantee
-                      </div>
-                      <div className="flex items-center text-gray-700">
-                        <div className="w-1.5 h-1.5 bg-black rounded-full mr-2"></div>
-                        Fire-rated & certified
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
               {/* Business Hours */}
               <div className="bg-white p-8 border-2 border-gray-200">
                 <div className="flex items-start space-x-4">
