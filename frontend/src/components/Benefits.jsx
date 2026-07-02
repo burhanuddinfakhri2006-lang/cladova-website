@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Leaf, Shield, Sparkles, Mountain } from 'lucide-react';
+import { Leaf, Shield, Sparkles, Mountain, Flame, Droplets, Wrench, Feather } from 'lucide-react';
 
 const Benefits = ({ scrollY }) => {
   const [isVisible, setIsVisible] = useState(false);
@@ -28,32 +28,46 @@ const Benefits = ({ scrollY }) => {
 
   const benefits = [
     {
-      icon: Mountain,
+      icon: Flame,
       title: 'Fire Rated & Safe',
       description: 'Fire-rated material ensuring maximum safety for all building applications with certified compliance.',
       features: ['Fire rated certified', 'Safety compliant', 'Non-combustible'],
-      image: 'https://images.unsplash.com/photo-1777566310373-2c285604f6aa',
+      image: 'https://images.unsplash.com/photo-1600095355173-b970ea5ceb46?w=800&q=80',
     },
     {
       icon: Shield,
-      title: 'Long-lasting Durability',
+      title: 'Long-lasting Effect',
       description: '50 years guarantee with 10 year warranty. Weather resistant and built to last decades in any climate.',
       features: ['50 year guarantee', '10 year warranty', 'Weather resistant'],
-      image: 'https://images.unsplash.com/photo-1620914695139-9507be60a425?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHx0cmF2ZXJ0aW5lJTIwc3RvbmV8ZW58MHx8fHwxNzgyOTY2NDY4fDA&ixlib=rb-4.1.0&q=85',
+      image: 'https://images.unsplash.com/photo-1606208594041-3dfd470247ce?w=800&q=80',
     },
     {
-      icon: Sparkles,
+      icon: Feather,
       title: 'Lightweight & Flexible',
       description: 'Lightweight design reduces structural load while maintaining strength. Flexible for various applications.',
       features: ['Reduces structural load', 'Lightweight material', 'Flexible installation'],
-      image: 'https://images.unsplash.com/photo-1554755229-ca4470e07232?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxjbGF5JTIwdGV4dHVyZXxlbnwwfHx8fDE3ODI5NjY0NzV8MA&ixlib=rb-4.1.0&q=85',
+      image: 'https://images.unsplash.com/photo-1657722228891-92de8b43f46d?w=800&q=80',
     },
     {
       icon: Leaf,
       title: 'Color Retention Excellence',
       description: 'Colors last for more than 15 years without fading. UV stable and weather resistant with sustainable composition.',
       features: ['15+ years color retention', 'UV stable', 'Fade resistant'],
-      image: 'https://images.unsplash.com/photo-1499976311613-703e57dd2e53?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHw0fHxyYXclMjBjbGF5fGVufDB8fHx8MTc4Mjk2NjQ2OHww&ixlib=rb-4.1.0&q=85',
+      image: 'https://images.pexels.com/photos/16024326/pexels-photo-16024326.jpeg?auto=compress&cs=tinysrgb&w=800',
+    },
+    {
+      icon: Droplets,
+      title: 'Self Maintaining',
+      description: 'Minimal maintenance required with self-cleaning properties. Easy to maintain surface stays pristine with minimal effort.',
+      features: ['Self-cleaning surface', 'Low maintenance', 'Easy to clean'],
+      image: 'https://images.pexels.com/photos/4709033/pexels-photo-4709033.jpeg?auto=compress&cs=tinysrgb&w=800',
+    },
+    {
+      icon: Wrench,
+      title: 'Easy Installation',
+      description: 'Simple installation process with flexible mounting options. Professional or DIY-friendly installation system.',
+      features: ['Quick installation', 'Multiple fixing methods', 'Professional support'],
+      image: 'https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?w=800&q=80',
     },
   ];
 
@@ -87,20 +101,18 @@ const Benefits = ({ scrollY }) => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {benefits.map((benefit, index) => (
             <div
               key={index}
               className={`group relative transform transition-all duration-1000 ${
                 isVisible
-                  ? 'translate-x-0 opacity-100'
-                  : index % 2 === 0
-                  ? '-translate-x-10 opacity-0'
-                  : 'translate-x-10 opacity-0'
+                  ? 'translate-y-0 opacity-100'
+                  : 'translate-y-10 opacity-0'
               }`}
-              style={{ transitionDelay: `${index * 200}ms` }}
+              style={{ transitionDelay: `${index * 150}ms` }}
             >
-              <div className="relative border-2 border-gray-200 hover:border-black transition-all duration-500 hover:shadow-2xl overflow-hidden">
+              <div className="relative border-2 border-gray-200 hover:border-black transition-all duration-500 hover:shadow-2xl overflow-hidden h-full">
                 <div className="aspect-video overflow-hidden">
                   <img 
                     src={benefit.image} 
@@ -109,28 +121,28 @@ const Benefits = ({ scrollY }) => {
                   />
                 </div>
                 
-                <div className="p-10">
-                  <div className="mb-6">
-                    <div className="w-20 h-20 flex items-center justify-center bg-black text-white group-hover:scale-110 transition-transform duration-300">
-                      <benefit.icon size={40} />
+                <div className="p-8">
+                  <div className="mb-4">
+                    <div className="w-16 h-16 flex items-center justify-center bg-black text-white group-hover:scale-110 transition-transform duration-300">
+                      <benefit.icon size={32} />
                     </div>
                   </div>
 
-                  <h3 className="text-2xl font-bold text-black mb-4">{benefit.title}</h3>
-                  <p className="text-gray-600 leading-relaxed mb-6">{benefit.description}</p>
+                  <h3 className="text-xl font-bold text-black mb-3">{benefit.title}</h3>
+                  <p className="text-gray-600 leading-relaxed mb-4 text-sm">{benefit.description}</p>
 
-                  <ul className="space-y-3">
+                  <ul className="space-y-2">
                     {benefit.features.map((feature, idx) => (
-                      <li key={idx} className="flex items-center text-sm text-gray-700">
-                        <div className="w-1.5 h-1.5 bg-black mr-3"></div>
+                      <li key={idx} className="flex items-center text-xs text-gray-700">
+                        <div className="w-1.5 h-1.5 bg-black mr-2"></div>
                         {feature}
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="absolute top-0 right-0 w-16 h-16 border-t-4 border-r-4 border-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                <div className="absolute bottom-0 left-0 w-16 h-16 border-b-4 border-l-4 border-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
             </div>
           ))}
