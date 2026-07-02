@@ -17,11 +17,13 @@ const Header = () => {
 
   const isProductsPage = location.pathname === '/products';
   const isContactPage = location.pathname === '/contact';
+  const isPortfolioPage = location.pathname === '/portfolio';
 
-  const navItems = (isProductsPage || isContactPage)
+  const navItems = (isProductsPage || isContactPage || isPortfolioPage)
     ? [
         { name: 'Home', path: '/' },
         { name: 'Products', path: '/products' },
+        { name: 'Portfolio', path: '/portfolio' },
         { name: 'Contact Us', path: '/contact' },
       ]
     : [
