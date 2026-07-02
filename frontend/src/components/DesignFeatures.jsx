@@ -33,7 +33,7 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Shape it your way with endless design possibilities',
       stat: '1000+',
       label: 'Design Options',
-      image: 'https://images.unsplash.com/photo-1605231591078-1d6208654b08?w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1600095355173-b970ea5ceb46?w=800&q=80',
     },
     {
       icon: Maximize,
@@ -41,7 +41,7 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Large format slabs up to 2400mm for seamless aesthetics',
       stat: '1200x2400mm',
       label: 'Max Size',
-      image: 'https://images.unsplash.com/photo-1557813282-bcd50093e38f?w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1606208594041-3dfd470247ce?w=800&q=80',
     },
     {
       icon: Grid,
@@ -49,7 +49,7 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Millimeter precision ensures flawless pattern matching',
       stat: '±0.1mm',
       label: 'Tolerance',
-      image: 'https://images.unsplash.com/photo-1601074231509-dce351c05199?w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1657722228891-92de8b43f46d?w=800&q=80',
     },
     {
       icon: Palette,
@@ -57,7 +57,7 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Authentic geological patterns that never repeat',
       stat: '50 Years',
       label: 'Guarantee',
-      image: 'https://images.unsplash.com/photo-1558464678-2f1570e8d60e?w=800&q=80',
+      image: 'https://images.pexels.com/photos/4709033/pexels-photo-4709033.jpeg?auto=compress&cs=tinysrgb&w=800',
     },
   ];
 
