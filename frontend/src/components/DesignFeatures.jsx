@@ -30,7 +30,7 @@ const DesignFeatures = ({ scrollY }) => {
     {
       icon: Move,
       title: 'Limitless Customization',
-      description: 'Shape it your way with endless design possibilities',
+      description: 'MCM can be shaped, cut, and customized on-site for endless design possibilities',
       stat: '1000+',
       label: 'Design Options',
       image: 'https://images.unsplash.com/photo-1550053808-52a75a05955d?w=800&q=80',
@@ -38,7 +38,7 @@ const DesignFeatures = ({ scrollY }) => {
     {
       icon: Maximize,
       title: 'Oversized Formats',
-      description: 'Large format slabs up to 2400mm for seamless aesthetics',
+      description: 'Large format MCM slabs up to 2400mm create seamless exterior facades',
       stat: '1200x2400mm',
       label: 'Max Size',
       image: 'https://images.unsplash.com/photo-1566305977571-5666677c6e98?w=800&q=80',
@@ -46,7 +46,7 @@ const DesignFeatures = ({ scrollY }) => {
     {
       icon: Grid,
       title: 'Perfect Alignment',
-      description: 'Millimeter precision ensures flawless pattern matching',
+      description: 'Modified clay composite ensures millimeter precision and flawless pattern matching',
       stat: '±0.1mm',
       label: 'Tolerance',
       image: 'https://images.pexels.com/photos/10488865/pexels-photo-10488865.jpeg?auto=compress&cs=tinysrgb&w=800',
@@ -54,7 +54,7 @@ const DesignFeatures = ({ scrollY }) => {
     {
       icon: Palette,
       title: 'Natural Textures',
-      description: 'Authentic geological patterns that never repeat',
+      description: 'Authentic mineral composite textures replicate natural travertine patterns',
       stat: '50 Years',
       label: 'Guarantee',
       image: 'https://images.pexels.com/photos/12956025/pexels-photo-12956025.jpeg?auto=compress&cs=tinysrgb&w=800',
