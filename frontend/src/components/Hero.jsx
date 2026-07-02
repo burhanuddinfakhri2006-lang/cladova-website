@@ -83,16 +83,16 @@ const Hero = ({ scrollY }) => {
           }`}
         >
           <div className="bg-white p-8 border-2 border-black shadow-xl text-center">
-            <div className="text-5xl font-bold text-black mb-2">95.4%</div>
-            <div className="text-sm text-gray-700 font-medium tracking-wide">CO2 Reduction</div>
+            <div className="text-5xl font-bold text-black mb-2">1500+</div>
+            <div className="text-sm text-gray-700 font-medium tracking-wide">Projects Worldwide</div>
           </div>
           <div className="bg-white p-8 border-2 border-black shadow-xl text-center">
-            <div className="text-5xl font-bold text-black mb-2">98.6%</div>
-            <div className="text-sm text-gray-700 font-medium tracking-wide">Sustainability</div>
+            <div className="text-5xl font-bold text-black mb-2">120+</div>
+            <div className="text-sm text-gray-700 font-medium tracking-wide">Countries</div>
           </div>
           <div className="bg-white p-8 border-2 border-black shadow-xl text-center">
-            <div className="text-5xl font-bold text-black mb-2">20+</div>
-            <div className="text-sm text-gray-700 font-medium tracking-wide">Applications</div>
+            <div className="text-5xl font-bold text-black mb-2">50</div>
+            <div className="text-sm text-gray-700 font-medium tracking-wide">Years Warranty</div>
           </div>
         </div>
       </div>

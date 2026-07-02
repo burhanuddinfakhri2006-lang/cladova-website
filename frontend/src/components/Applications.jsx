@@ -28,40 +28,40 @@ const Applications = ({ scrollY }) => {
 
   const applications = [
     {
-      icon: Home,
-      title: 'Walls & Ceilings',
-      description: 'Transform interior spaces with seamless, oversized travertine surfaces',
-      examples: ['Living rooms', 'Bedrooms', 'Feature walls'],
-    },
-    {
-      icon: Droplet,
-      title: 'Bathrooms',
-      description: 'Versatile applications with spray resistant, hygienic, and easy to clean properties',
-      examples: ['Shower walls', 'Vanity areas', 'Floor tiles'],
-    },
-    {
-      icon: Utensils,
-      title: 'Kitchens',
-      description: 'Durable surfaces perfect for countertops, backsplashes, and cabinetry',
-      examples: ['Countertops', 'Backsplash', 'Island surfaces'],
-    },
-    {
       icon: Building2,
-      title: 'Commercial Spaces',
-      description: 'Ideal for high-traffic areas with superior durability and aesthetics',
-      examples: ['Lobbies', 'Retail', 'Offices'],
+      title: 'Building Facades',
+      description: 'Stunning exterior cladding for modern and traditional architecture',
+      examples: ['High-rise buildings', 'Commercial facades', 'Residential exteriors'],
     },
     {
       icon: Wind,
-      title: 'Outdoor Applications',
-      description: 'Weather resistant for facades, cladding, and exterior features',
-      examples: ['Facades', 'Cladding', 'Pathways'],
+      title: 'Outdoor Cladding',
+      description: 'Weather-resistant exterior surfaces suitable for all climates with 50-year guarantee',
+      examples: ['Exterior walls', 'Outdoor panels', 'Weatherproof facades'],
+    },
+    {
+      icon: Home,
+      title: 'Exterior Features',
+      description: 'Durable outdoor architectural elements with superior weather resistance',
+      examples: ['Entrance facades', 'Exterior columns', 'Outdoor features'],
     },
     {
       icon: Waves,
-      title: 'Wet Areas',
-      description: 'Suitable for irregular shapes with over 70 million coatings in 25+ countries',
-      examples: ['Pool areas', 'Spas', 'Saunas'],
+      title: 'Landscape & Outdoor',
+      description: 'Perfect for outdoor applications including pathways and exterior features',
+      examples: ['Outdoor pathways', 'Garden walls', 'Exterior landscapes'],
+    },
+    {
+      icon: Home,
+      title: 'Interior Walls (Limited)',
+      description: 'Premium interior applications for selected high-traffic areas',
+      examples: ['Feature walls', 'Commercial lobbies', 'High-traffic zones'],
+    },
+    {
+      icon: Droplet,
+      title: 'Specialized Areas',
+      description: 'Weather-resistant solutions for challenging outdoor environments',
+      examples: ['Coastal areas', 'Extreme climates', 'High-altitude regions'],
     },
   ];
 
@@ -143,16 +143,16 @@ const Applications = ({ scrollY }) => {
           }`}
         >
           <div className="text-center p-8 bg-gray-50">
-            <div className="text-4xl font-bold text-black mb-2">70M+</div>
-            <div className="text-sm text-gray-600">Applications Worldwide</div>
+            <div className="text-4xl font-bold text-black mb-2">1500+</div>
+            <div className="text-sm text-gray-600">Projects Completed Globally</div>
           </div>
           <div className="text-center p-8 bg-gray-50">
-            <div className="text-4xl font-bold text-black mb-2">25+</div>
-            <div className="text-sm text-gray-600">Countries & Regions</div>
+            <div className="text-4xl font-bold text-black mb-2">120+</div>
+            <div className="text-sm text-gray-600">Countries & Territories</div>
           </div>
           <div className="text-center p-8 bg-gray-50">
-            <div className="text-4xl font-bold text-black mb-2">20+</div>
-            <div className="text-sm text-gray-600">Application Scenarios</div>
+            <div className="text-4xl font-bold text-black mb-2">Exterior</div>
+            <div className="text-sm text-gray-600">Primary Focus - Outdoor Applications</div>
           </div>
         </div>
       </div>

@@ -157,8 +157,8 @@ const Certifications = ({ scrollY }) => {
         >
           <h3 className="text-3xl font-bold text-center mb-12">Global Standards & Compliance</h3>
           
-          {/* Full Certification Image */}
-          <div className="max-w-6xl mx-auto">
+          {/* Full Certification Image with Black Background */}
+          <div className="max-w-6xl mx-auto bg-black p-8">
             <img
               src="https://customer-assets.emergentagent.com/job_phomi-hold/artifacts/q8qwqmvj_Screen%20Shot%202026-07-02%20at%207.18.16%20AM.png"
               alt="CLADOVA Certifications - Bureau Veritas, TUV, CQC, CB, CE, CCC, ISO 9001, Singapore Green Label, ISO 14001, UL Green Guard, EPD, EU Fire Resistant"
@@ -167,17 +167,32 @@ const Certifications = ({ scrollY }) => {
           </div>
         </div>
 
-        {/* Trust Badge */}
+        {/* Trust Badge with Updated Stats */}
         <div
           className={`mt-20 text-center transform transition-all duration-1000 delay-700 ${
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
           }`}
         >
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto mb-12">
+            <div className="p-8 bg-white/5 border border-white/20">
+              <div className="text-5xl font-bold mb-2">1500+</div>
+              <div className="text-gray-400">Projects Completed</div>
+            </div>
+            <div className="p-8 bg-white/5 border border-white/20">
+              <div className="text-5xl font-bold mb-2">120+</div>
+              <div className="text-gray-400">Countries Worldwide</div>
+            </div>
+            <div className="p-8 bg-white/5 border border-white/20">
+              <div className="text-5xl font-bold mb-2">50 Years</div>
+              <div className="text-gray-400">Warranty Guarantee</div>
+            </div>
+          </div>
+          
           <div className="inline-flex items-center space-x-3 px-8 py-4 bg-white text-black">
             <Award size={32} />
             <div className="text-left">
-              <div className="font-bold text-lg">Trusted Globally</div>
-              <div className="text-sm text-gray-600">70M+ Applications in 25+ Countries</div>
+              <div className="font-bold text-lg">Trusted Globally for Exterior Applications</div>
+              <div className="text-sm text-gray-600">Building facades • Outdoor cladding • Weather-resistant solutions</div>
             </div>
           </div>
         </div>
