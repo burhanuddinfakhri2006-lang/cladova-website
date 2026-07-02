@@ -17,6 +17,17 @@ const Hero = ({ scrollY }) => {
       ref={heroRef}
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-white"
     >
+      {/* Background Image - Sandstone/Canyon */}
+      <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0 bg-cover bg-center opacity-10" 
+          style={{
+            backgroundImage: 'url(https://images.unsplash.com/photo-1628926716155-861a3c7c64e6?w=1920&q=80)',
+            transform: `translateY(${parallaxOffset * 0.2}px)`
+          }}
+        ></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/60 to-white"></div>
+      </div>
+
       <div className="relative z-10 w-full max-w-[1800px] mx-auto px-6 pt-32 pb-20">
         {/* Top Badge and Heading */}
         <div
