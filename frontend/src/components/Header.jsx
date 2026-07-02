@@ -28,6 +28,7 @@ const Header = () => {
       ]
     : [
         { name: 'Products', path: '/products' },
+        { name: 'Portfolio', path: '/portfolio' },
         { name: 'Specs', path: '#specs' },
         { name: 'Benefits', path: '#benefits' },
         { name: 'Design', path: '#design' },
