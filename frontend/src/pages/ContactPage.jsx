@@ -65,7 +65,7 @@ const ContactPage = () => {
       {/* Contact Info Cards */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
             {/* Email */}
             <div
               className={`group bg-white p-8 border-2 border-gray-200 hover:border-black transition-all duration-500 transform ${
@@ -119,21 +119,6 @@ const ContactPage = () => {
                   </a>
                 </div>
               </div>
-            </div>
-
-            {/* Location */}
-            <div
-              className={`group bg-white p-8 border-2 border-gray-200 hover:border-black transition-all duration-500 transform ${
-                isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
-              }`}
-              style={{ transitionDelay: '300ms' }}
-            >
-              <div className="w-16 h-16 bg-black text-white flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <Globe size={32} />
-              </div>
-              <h3 className="text-xl font-bold text-black mb-2">Global Reach</h3>
-              <p className="text-gray-600 mb-4">120+ Countries Worldwide</p>
-              <p className="text-black font-semibold">1500+ Projects Completed</p>
             </div>
           </div>
 

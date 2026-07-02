@@ -59,32 +59,47 @@ const Footer = () => {
 
         {/* Contact Info */}
         <div className="border-t border-gray-800 pt-12 mb-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="flex items-start space-x-4">
-              <div className="w-10 h-10 flex items-center justify-center bg-white text-black">
+              <div className="w-10 h-10 flex items-center justify-center bg-white text-black flex-shrink-0">
                 <Mail size={20} />
               </div>
               <div>
-                <div className="text-sm text-gray-400 mb-1">Email</div>
-                <div className="text-white">contact@cladova.com</div>
+                <div className="text-sm text-gray-400 mb-2">Email</div>
+                <a href="mailto:info@cladova.com" className="text-white hover:text-gray-300 transition-colors block">
+                  info@cladova.com
+                </a>
+                <a href="mailto:yncgloballtd@gmail.com" className="text-white hover:text-gray-300 transition-colors block mt-1">
+                  yncgloballtd@gmail.com
+                </a>
               </div>
             </div>
             <div className="flex items-start space-x-4">
-              <div className="w-10 h-10 flex items-center justify-center bg-white text-black">
+              <div className="w-10 h-10 flex items-center justify-center bg-white text-black flex-shrink-0">
                 <Phone size={20} />
               </div>
               <div>
-                <div className="text-sm text-gray-400 mb-1">Phone</div>
-                <div className="text-white">+1 (555) 123-4567</div>
-              </div>
-            </div>
-            <div className="flex items-start space-x-4">
-              <div className="w-10 h-10 flex items-center justify-center bg-white text-black">
-                <MapPin size={20} />
-              </div>
-              <div>
-                <div className="text-sm text-gray-400 mb-1">Location</div>
-                <div className="text-white">Global Headquarters</div>
+                <div className="text-sm text-gray-400 mb-2">Phone</div>
+                <div className="space-y-2 text-sm">
+                  <div>
+                    <span className="text-gray-400">East Africa:</span>
+                    <a href="tel:+254781148510" className="text-white hover:text-gray-300 transition-colors ml-2">
+                      +254 781 148 510
+                    </a>
+                  </div>
+                  <div>
+                    <span className="text-gray-400">South East Asia:</span>
+                    <a href="tel:+66649643782" className="text-white hover:text-gray-300 transition-colors ml-2">
+                      +66 64 964 3782
+                    </a>
+                  </div>
+                  <div>
+                    <span className="text-gray-400">Middle East:</span>
+                    <a href="tel:+971501764054" className="text-white hover:text-gray-300 transition-colors ml-2">
+                      +971 50 176 4054
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
