@@ -149,86 +149,21 @@ const Certifications = ({ scrollY }) => {
           ))}
         </div>
 
-        {/* Standards Grid */}
+        {/* Standards Grid with Real Certification Logos */}
         <div
           className={`transform transition-all duration-1000 delay-500 ${
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
           }`}
         >
           <h3 className="text-3xl font-bold text-center mb-12">Global Standards & Compliance</h3>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
-            {/* Bureau Veritas */}
-            <div className="group p-6 bg-white hover:bg-gray-50 border-2 border-white/20 hover:border-white transition-all duration-300 flex flex-col items-center justify-center min-h-[200px]">
-              <div className="h-24 flex items-center justify-center mb-4 w-full">
-                <div className="text-center">
-                  <div className="text-4xl font-bold text-black mb-2">BV</div>
-                  <div className="text-xs font-semibold text-gray-700 uppercase tracking-wide">Bureau Veritas</div>
-                </div>
-              </div>
-              <p className="text-xs text-gray-600 text-center font-medium">Certified Quality</p>
-            </div>
-
-            {/* Green Label Singapore */}
-            <div className="group p-6 bg-white hover:bg-gray-50 border-2 border-white/20 hover:border-white transition-all duration-300 flex flex-col items-center justify-center min-h-[200px]">
-              <div className="h-24 flex items-center justify-center mb-4 w-full">
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mb-2 mx-auto">
-                    <svg className="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                    </svg>
-                  </div>
-                  <div className="text-xs font-semibold text-gray-700 uppercase tracking-wide">Green Label</div>
-                </div>
-              </div>
-              <p className="text-xs text-gray-600 text-center font-medium">Singapore Certified</p>
-            </div>
-
-            {/* LEED */}
-            <div className="group p-6 bg-white hover:bg-gray-50 border-2 border-white/20 hover:border-white transition-all duration-300 flex flex-col items-center justify-center min-h-[200px]">
-              <div className="h-24 flex items-center justify-center mb-4 w-full">
-                <div className="text-center">
-                  <div className="text-4xl font-bold text-green-600 mb-2">LEED</div>
-                  <div className="text-xs font-semibold text-gray-700 uppercase tracking-wide">Leadership in Energy</div>
-                </div>
-              </div>
-              <p className="text-xs text-gray-600 text-center font-medium">Environmental Design</p>
-            </div>
-
-            {/* UL Greenguard */}
-            <div className="group p-6 bg-white hover:bg-gray-50 border-2 border-white/20 hover:border-white transition-all duration-300 flex flex-col items-center justify-center min-h-[200px]">
-              <div className="h-24 flex items-center justify-center mb-4 w-full">
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mb-2 mx-auto">
-                    <span className="text-white font-bold text-lg">UL</span>
-                  </div>
-                  <div className="text-xs font-semibold text-gray-700 uppercase tracking-wide">Greenguard</div>
-                </div>
-              </div>
-              <p className="text-xs text-gray-600 text-center font-medium">Gold Certified</p>
-            </div>
-
-            {/* EU Ecolabel */}
-            <div className="group p-6 bg-white hover:bg-gray-50 border-2 border-white/20 hover:border-white transition-all duration-300 flex flex-col items-center justify-center min-h-[200px]">
-              <div className="h-24 flex items-center justify-center mb-4 w-full">
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mb-2 mx-auto relative overflow-hidden">
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      {[...Array(12)].map((_, i) => (
-                        <div
-                          key={i}
-                          className="absolute w-1 h-1 bg-yellow-300 rounded-full"
-                          style={{
-                            transform: `rotate(${i * 30}deg) translateY(-20px)`,
-                          }}
-                        />
-                      ))}
-                    </div>
-                  </div>
-                  <div className="text-xs font-semibold text-gray-700 uppercase tracking-wide">EU Ecolabel</div>
-                </div>
-              </div>
-              <p className="text-xs text-gray-600 text-center font-medium">European Standard</p>
-            </div>
+          
+          {/* Full Certification Image */}
+          <div className="max-w-6xl mx-auto">
+            <img
+              src="https://customer-assets.emergentagent.com/job_phomi-hold/artifacts/q8qwqmvj_Screen%20Shot%202026-07-02%20at%207.18.16%20AM.png"
+              alt="CLADOVA Certifications - Bureau Veritas, TUV, CQC, CB, CE, CCC, ISO 9001, Singapore Green Label, ISO 14001, UL Green Guard, EPD, EU Fire Resistant"
+              className="w-full h-auto"
+            />
           </div>
         </div>
 

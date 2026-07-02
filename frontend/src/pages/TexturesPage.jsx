@@ -13,7 +13,7 @@ const TexturesPage = () => {
     setIsVisible(true);
   }, []);
 
-  const categories = ['all', 'classic', 'modern', 'rustic', 'polished'];
+  const categories = ['all', 'classic', 'modern', 'rustic', 'polished', 'textured'];
 
   const filteredTextures = selectedCategory === 'all' 
     ? textures 
