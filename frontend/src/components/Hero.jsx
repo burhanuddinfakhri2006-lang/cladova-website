@@ -38,10 +38,10 @@ const Hero = ({ scrollY }) => {
           <div className="inline-block px-6 py-3 bg-black text-white text-sm font-semibold tracking-wider mb-6">
             MODIFIED CLAY MATERIALS
           </div>
-          <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-black leading-none tracking-tight mb-4">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-black leading-none tracking-tight mb-4">
             Shape It <span className="text-gray-400">Your Way</span>
           </h1>
-          <p className="text-xl md:text-2xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-base md:text-xl lg:text-2xl text-gray-600 leading-relaxed max-w-3xl mx-auto px-4">
             Limitless Possibilities with Masterfully Crafted Travertine Surfaces
           </p>
         </div>
@@ -53,8 +53,8 @@ const Hero = ({ scrollY }) => {
           }`}
           style={{ transform: `translateY(${-parallaxOffset * 0.3}px)` }}
         >
-          {/* Decorative Frame */}
-          <div className="absolute -inset-4 border-4 border-black/10 pointer-events-none"></div>
+          {/* Decorative Frame - Hidden on mobile */}
+          <div className="absolute -inset-4 border-4 border-black/10 pointer-events-none hidden md:block"></div>
           
           {/* Main Image Container */}
           <div className="relative bg-gradient-to-r from-white via-white to-black shadow-2xl overflow-hidden">
@@ -69,10 +69,10 @@ const Hero = ({ scrollY }) => {
             <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/20 to-transparent pointer-events-none"></div>
           </div>
 
-          {/* Floating Corner Labels */}
-          <div className="absolute -top-6 -left-6 bg-black text-white px-6 py-3 shadow-xl">
-            <div className="text-xs font-semibold">Precision Crafted</div>
-            <div className="text-2xl font-bold">±0.1mm</div>
+          {/* Floating Corner Labels - Adjusted for mobile */}
+          <div className="absolute top-2 left-2 md:-top-6 md:-left-6 bg-black text-white px-3 py-2 md:px-6 md:py-3 shadow-xl">
+            <div className="text-[10px] md:text-xs font-semibold">Precision Crafted</div>
+            <div className="text-lg md:text-2xl font-bold">±0.1mm</div>
           </div>
         </div>
 
@@ -97,20 +97,20 @@ const Hero = ({ scrollY }) => {
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
           }`}
         >
-          <button className="group px-6 py-3 bg-white border-2 border-gray-300 text-black text-sm font-medium hover:border-black transition-all duration-300 flex items-center justify-center space-x-2">
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <button className="group px-4 py-2 md:px-6 md:py-3 bg-white border-2 border-gray-300 text-black text-xs md:text-sm font-medium hover:border-black transition-all duration-300 flex items-center justify-center space-x-2">
+            <svg className="w-4 h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
             </svg>
             <span>Image Gallery</span>
           </button>
-          <button className="group px-6 py-3 bg-white border-2 border-gray-300 text-black text-sm font-medium hover:border-black transition-all duration-300 flex items-center justify-center space-x-2">
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <button className="group px-4 py-2 md:px-6 md:py-3 bg-white border-2 border-gray-300 text-black text-xs md:text-sm font-medium hover:border-black transition-all duration-300 flex items-center justify-center space-x-2">
+            <svg className="w-4 h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
             </svg>
             <span>Master Catalog</span>
           </button>
-          <button className="group px-6 py-3 bg-white border-2 border-gray-300 text-black text-sm font-medium hover:border-black transition-all duration-300 flex items-center justify-center space-x-2">
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <button className="group px-4 py-2 md:px-6 md:py-3 bg-white border-2 border-gray-300 text-black text-xs md:text-sm font-medium hover:border-black transition-all duration-300 flex items-center justify-center space-x-2">
+            <svg className="w-4 h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
             </svg>
             <span>Specification Data Sheet</span>
