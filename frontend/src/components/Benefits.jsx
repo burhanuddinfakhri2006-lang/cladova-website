@@ -32,21 +32,21 @@ const Benefits = ({ scrollY }) => {
       title: 'Fire Rated & Safe',
       description: 'Fire-rated MCM certified for safety. Non-combustible natural clay composite meets all building safety standards.',
       features: ['Fire rated certified', 'Safety compliant', 'Non-combustible'],
-      image: 'https://images.unsplash.com/photo-1600095355173-b970ea5ceb46?w=800&q=80',
+      image: 'product-images/Fire .png',
     },
     {
       icon: Shield,
       title: 'Long-lasting Effect',
       description: '50 years guarantee with 10 year warranty. Modified clay withstands extreme weather, UV, and temperature changes.',
       features: ['50 year guarantee', '10 year warranty', 'Weather resistant'],
-      image: 'https://images.unsplash.com/photo-1606208594041-3dfd470247ce?w=800&q=80',
+      image: 'product-images/Long lasting.jpeg',
     },
     {
       icon: Feather,
       title: 'Lightweight & Flexible',
       description: 'Ultra-lightweight (3-4 kg/m²) MCM reduces structural load by 80%. Flexible composite bends around curves without cracking.',
       features: ['Reduces structural load', 'Lightweight material', 'Flexible installation'],
-      image: 'https://images.unsplash.com/photo-1657722228891-92de8b43f46d?w=800&q=80',
+      image: 'product-images/Flexi.jpg',
     },
     {
       icon: Leaf,
@@ -60,14 +60,14 @@ const Benefits = ({ scrollY }) => {
       title: 'Self Maintaining',
       description: 'Low-maintenance MCM surface resists dirt and stains. Natural clay texture cleans easily with water, no special treatment needed.',
       features: ['Self-cleaning surface', 'Low maintenance', 'Easy to clean'],
-      image: 'https://images.pexels.com/photos/4709033/pexels-photo-4709033.jpeg?auto=compress&cs=tinysrgb&w=800',
+      image: 'product-images/CLADOVA MCM (2).jpg',
     },
     {
       icon: Wrench,
       title: 'Easy Installation',
       description: 'Simple installation with flexible mounting. MCM can be cut, drilled, and shaped on-site without specialized tools.',
       features: ['Quick installation', 'Multiple fixing methods', 'Professional support'],
-      image: 'https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?w=800&q=80',
+      image: 'product-images/Install.jpg',
     },
   ];
 

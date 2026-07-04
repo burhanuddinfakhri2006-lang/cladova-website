@@ -32,21 +32,21 @@ const Applications = ({ scrollY }) => {
       title: 'Building Facades',
       description: 'Stunning exterior cladding for modern and traditional architecture',
       examples: ['High-rise buildings', 'Commercial facades', 'Residential exteriors'],
-      image: 'https://images.unsplash.com/photo-1614595737476-42487331b8a1?w=800&q=80',
+      image: '/hero/CLADOVA MCM (3).jpg',
     },
     {
       icon: Wind,
       title: 'Outdoor Cladding',
       description: 'Weather-resistant exterior surfaces suitable for all climates with 50-year guarantee',
       examples: ['Exterior walls', 'Outdoor panels', 'Weatherproof facades'],
-      image: 'https://images.unsplash.com/photo-1615406020658-6c4b805f1f30?w=800&q=80',
+      image: '/hero/CLADOVA MCM (5).jpg',
     },
     {
       icon: Home,
       title: 'Exterior Features',
       description: 'Durable outdoor architectural elements with superior weather resistance',
       examples: ['Entrance facades', 'Exterior columns', 'Outdoor features'],
-      image: 'https://images.unsplash.com/photo-1619218070141-bcfeb8b93074?w=800&q=80',
+      image: '/product-images/MCM 5.png',
     },
     {
       icon: Waves,
@@ -60,7 +60,7 @@ const Applications = ({ scrollY }) => {
       title: 'Interior Walls',
       description: 'Premium interior applications for selected high-traffic areas',
       examples: ['Feature walls', 'Commercial lobbies', 'High-traffic zones'],
-      image: 'https://images.unsplash.com/photo-1781447946694-0866520da37e?w=800&q=80',
+      image: 'product-images/MCM int.jpeg',
     },
     {
       icon: Droplet,
