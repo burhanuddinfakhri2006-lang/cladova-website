@@ -117,66 +117,66 @@ const Hero = ({ scrollY }) => {
           </button>
         </div>
 
-        {/* Image Gallery Section - 3 Images Side by Side */}
+        {/* Image Gallery Section - 3 Large Images Side by Side */}
         <div
-          className={`max-w-6xl mx-auto mb-16 transform transition-all duration-1500 delay-700 ${
+          className={`w-full max-w-[1400px] mx-auto mb-20 px-6 transform transition-all duration-1500 delay-700 ${
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
           }`}
         >
-          <div className="text-center mb-8">
-            <h3 className="text-2xl md:text-3xl font-bold text-black mb-2">MCM Excellence Gallery</h3>
-            <p className="text-gray-600 text-sm md:text-base">Premium modified clay materials in real applications</p>
+          <div className="text-center mb-10">
+            <h3 className="text-3xl md:text-4xl font-bold text-black mb-3">MCM Excellence Gallery</h3>
+            <p className="text-gray-600 text-base md:text-lg">Premium modified clay materials in real applications</p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Image 1 */}
-            <div className="group relative aspect-[4/3] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-lg">
+            <div className="group relative aspect-[3/4] md:aspect-[3/4] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1600095355173-b970ea5ceb46?w=800&q=80"
+                src="https://images.unsplash.com/photo-1600095355173-b970ea5ceb46?w=1200&q=80"
                 alt="MCM Installation 1"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                <div className="text-white text-center px-4">
-                  <p className="text-sm font-semibold">Exterior Application</p>
-                  <p className="text-xs text-gray-300 mt-1">Commercial Facade</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-8">
+                <div className="text-white text-center px-6">
+                  <p className="text-xl font-bold mb-2">Exterior Application</p>
+                  <p className="text-sm text-gray-300">Commercial Facade Installation</p>
                 </div>
               </div>
             </div>
 
             {/* Image 2 */}
-            <div className="group relative aspect-[4/3] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-lg">
+            <div className="group relative aspect-[3/4] md:aspect-[3/4] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1606208594041-3dfd470247ce?w=800&q=80"
+                src="https://images.unsplash.com/photo-1606208594041-3dfd470247ce?w=1200&q=80"
                 alt="MCM Installation 2"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                <div className="text-white text-center px-4">
-                  <p className="text-sm font-semibold">Travertine Texture</p>
-                  <p className="text-xs text-gray-300 mt-1">Natural Finish</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-8">
+                <div className="text-white text-center px-6">
+                  <p className="text-xl font-bold mb-2">Travertine Texture</p>
+                  <p className="text-sm text-gray-300">Natural Stone Finish</p>
                 </div>
               </div>
             </div>
 
             {/* Image 3 */}
-            <div className="group relative aspect-[4/3] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-lg">
+            <div className="group relative aspect-[3/4] md:aspect-[3/4] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1657722228891-92de8b43f46d?w=800&q=80"
+                src="https://images.unsplash.com/photo-1657722228891-92de8b43f46d?w=1200&q=80"
                 alt="MCM Installation 3"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                <div className="text-white text-center px-4">
-                  <p className="text-sm font-semibold">Premium Quality</p>
-                  <p className="text-xs text-gray-300 mt-1">50 Year Guarantee</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-8">
+                <div className="text-white text-center px-6">
+                  <p className="text-xl font-bold mb-2">Premium Quality</p>
+                  <p className="text-sm text-gray-300">50 Year Guarantee MCM</p>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="text-center mt-6">
-            <p className="text-xs text-gray-500 italic">Images can be replaced by uploading new ones to this section</p>
+          <div className="text-center mt-8">
+            <p className="text-sm text-gray-500 italic">Images can be replaced by uploading new ones to this section</p>
           </div>
         </div>
 
