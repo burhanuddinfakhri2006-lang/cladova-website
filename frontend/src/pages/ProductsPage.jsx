@@ -196,7 +196,7 @@ const ProductsPage = () => {
 
           <a
             href="/master-catalog.pdf"
-            download="CLADOVA_Master_Catalog.pdf"
+            download="Master-Catalog.pdf"
             className="inline-flex px-10 py-5 bg-white text-black text-lg font-medium hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 items-center justify-center"
           >
             Download Master Catalog

@@ -157,14 +157,14 @@ const Certifications = ({ scrollY }) => {
         >
           <h3 className="text-3xl font-bold text-center mb-12">Global Standards & Compliance</h3>
           
-          {/* Full Certification Image with Black Background */}
-          <div className="max-w-6xl mx-auto bg-black p-8">
+          {/* Full Certification Image */}
+          <div className="max-w-6xl mx-auto bg-black border border-white/10 p-6 rounded-lg overflow-hidden">
             <img
-              src="https://customer-assets.emergentagent.com/job_phomi-hold/artifacts/q8qwqmvj_Screen%20Shot%202026-07-02%20at%207.18.16%20AM.png"
-              alt="CLADOVA Certifications - Bureau Veritas, TUV, CQC, CB, CE, CCC, ISO 9001, Singapore Green Label, ISO 14001, UL Green Guard, EPD, EU Fire Resistant"
-              className="w-full h-auto"
-            />
-          </div>
+               src="/product-images/Certification.png"
+               alt="CLADOVA Certifications"
+              className="w-full h-auto object-contain"
+               />
+            </div>
         </div>
 
         {/* Trust Badge with Updated Stats */}

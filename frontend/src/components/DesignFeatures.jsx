@@ -41,7 +41,7 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Large format MCM slabs up to 2400mm create seamless exterior facades',
       stat: '1200x2400mm',
       label: 'Max Size',
-      image: 'https://images.unsplash.com/photo-1566305977571-5666677c6e98?w=800&q=80',
+      image: '/product-images/Large Format.png',
     },
     {
       icon: Grid,
@@ -49,7 +49,7 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Modified clay composite ensures millimeter precision and flawless pattern matching',
       stat: '±0.1mm',
       label: 'Tolerance',
-      image: 'https://images.pexels.com/photos/10488865/pexels-photo-10488865.jpeg?auto=compress&cs=tinysrgb&w=800',
+      image: '/product-images/MARBLE.png',
     },
     {
       icon: Palette,
@@ -57,7 +57,7 @@ const DesignFeatures = ({ scrollY }) => {
       description: 'Authentic mineral composite textures replicate natural travertine patterns',
       stat: '50 Years',
       label: 'Guarantee',
-      image: 'https://images.pexels.com/photos/12956025/pexels-photo-12956025.jpeg?auto=compress&cs=tinysrgb&w=800',
+      image: '/product-images/Natural textures.png',
     },
   ];
 

@@ -132,7 +132,7 @@ const Hero = ({ scrollY }) => {
             {/* Image 1 */}
             <div className="group relative aspect-[3/4] md:aspect-[3/4] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1600095355173-b970ea5ceb46?w=1200&q=80"
+                src="/product-images/IMG 3.png"
                 alt="MCM Installation 1"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
@@ -147,7 +147,7 @@ const Hero = ({ scrollY }) => {
             {/* Image 2 */}
             <div className="group relative aspect-[3/4] md:aspect-[3/4] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1606208594041-3dfd470247ce?w=1200&q=80"
+                src="/product-images/Ocean img 2.png"
                 alt="MCM Installation 2"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
@@ -162,7 +162,7 @@ const Hero = ({ scrollY }) => {
             {/* Image 3 */}
             <div className="group relative aspect-[3/4] md:aspect-[3/4] overflow-hidden border-2 border-gray-200 hover:border-black transition-all duration-500 shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1657722228891-92de8b43f46d?w=1200&q=80"
+                src="/product-images/IMG HERO 3.png"
                 alt="MCM Installation 3"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />

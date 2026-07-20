@@ -24,7 +24,7 @@ const ProjectPortfolioPage = () => {
           </p>
 
           <a
-            href="/CLADOVA-projectportfolio.pdf"
+            href="/CLADOVA-project-portfolio.pdf"
             download="CLADOVA_project_portfolio.pdf"
             className="inline-flex items-center gap-4 bg-white text-black px-10 py-6 text-xl font-bold rounded hover:bg-gray-200 transition-all duration-300"
           >
